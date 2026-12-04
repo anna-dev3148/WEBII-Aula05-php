@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Diário</title>
+</head>
+<body>
+    <h2>Escrever no Diário</h2>
+    <form action="salva_diario.php" method="POST">
+        <label for="">Data:</label><br>
+        <input type="date" name="data" required><br><br>
+
+        <label for="">Relato do dia:</label><br>
+        <textarea name="texto" rows="5" cols="40" required></textarea><br><br>
+
+        <input type="submit" value="Salvar no Diário">
+    </form>
+    <br>
+    <a href="mostra_diario.php">Ler páginas do diário</a>
+</body>
+</html>
